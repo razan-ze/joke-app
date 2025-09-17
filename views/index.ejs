@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Joke Generator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>😂 Welcome to Joke Generator</h1>
+    <p>Choose a category and get your joke!</p>
+
+    <form action="/joke" method="get" class="form-box">
+      <select name="category" class="select-box">
+        <option value="Any">Any</option>
+        <option value="Programming">Programming</option>
+        <option value="Misc">Misc</option>
+        <option value="Pun">Pun</option>
+        <option value="Spooky">Spooky</option>
+        <option value="Christmas">Christmas</option>
+      </select>
+      <button type="submit" class="btn">Get Joke</button>
+    </form>
+  </div>
+<%- include("footer.ejs") %>
+ 
+</body>
+</html>

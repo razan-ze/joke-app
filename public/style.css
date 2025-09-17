@@ -1,0 +1,127 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.select-box{
+background: rgba(255, 255, 255, 0.9);
+  margin: 15px 10px;
+  padding: 15px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+body{
+
+  background: url("images/joke.jpg") no-repeat center center fixed; 
+  background-size: cover; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #333;
+}
+
+/* Container centered */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+  flex-grow: 1;
+
+  /* center vertically */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title */
+.title {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  animation: bounce 2s infinite;
+  color: #333;
+}
+
+/* Form Styling */
+.form {
+  margin-bottom: 30px;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.styled-select {
+  padding: 15px 20px;
+  border-radius: 15px;
+  border: 3px solid #fbc02d;
+  background: white;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  transition: 0.3s;
+  width: 250px; /* make it large */
+  text-align: center;
+}
+
+.styled-select:hover {
+  border-color: #f57f17;
+  transform: scale(1.05);
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #fbc02d;
+  border: none;
+  border-radius: 15px;
+  color: #333;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #f57f17;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 600px;
+  font-size: 1.3rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.8);
+  border-top: 3px solid #fbc02d;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-15px); }
+  60% { transform: translateY(-8px); }
+}

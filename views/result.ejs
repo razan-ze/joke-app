@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Joke</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container result">
+    <h1>Here’s your joke 😆</h1>
+
+    <% if (joke.error) { %>
+      <div class="card">
+        <p>❌ Oops! Couldn’t fetch a joke. Try again.</p>
+      </div>
+    <% } else if (joke.type === "single") { %>
+      <div class="card">
+        <p><%= joke.joke %></p>
+      </div>
+    <% } else { %>
+      <div class="card">
+        <p><strong><%= joke.setup %></strong></p>
+        <p><em><%= joke.delivery %></em></p>
+      </div>
+    <% } %>
+
+    <a href="/" class="btn">Get Another</a>
+  </div>
+  <%- include("footer.ejs") %>
+</body>
+</html>
